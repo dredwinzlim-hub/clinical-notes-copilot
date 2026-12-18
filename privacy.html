@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Clinical Notes Co-Pilot</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a href="./"><img src="logo.png" alt="Clinical Notes Co-Pilot home"></a><h1>Privacy policy</h1></header>
+<p class="muted">Effective 18 December 2026</p>
+
+<p>Clinical Notes Co-Pilot ("the extension") is a browser extension used by a dental practice's dentists to write clinical notes for appointments in the practice's dental software (Dentally). This policy explains what it reads, where that information goes and how long it is kept.</p>
+
+<h2>What it reads</h2>
+<ul>
+<li><strong>The treatment plan on screen.</strong> On the practice's Dentally pages only (app.apac.dentally.com), it reads the treatment charted for the selected appointment and the next appointment: item codes, descriptions, teeth and surfaces. It also reads the patient and appointment ID numbers from the page address. It does not read dates of birth, contact details, prices or payment details.</li>
+<li><strong>The day calendar</strong>, when the dentist opens it: for the dentist's own column only, appointment times, types and statuses. Patient names are turned into a one-way code inside the page so appointments can be matched to charts; names themselves are never kept.</li>
+<li><strong>The dentist's own past notes</strong>, from the Clinical sidebar, only when the dentist turns Training Mode on or asks for their last note, and only notes written under their own initials. These stay in the extension's memory and are never stored.</li>
+<li><strong>What the dentist types</strong>: rough notes, and the note they review and approve.</li>
+</ul>
+
+<h2>Where information is kept</h2>
+<ul>
+<li><strong>Notes being written</strong> (rough notes, generated notes, notes set aside for later) are kept in the browser's memory-only session storage. They are deleted when the browser closes, when the dentist clears them, or after the retention time set in Settings (12 hours by default).</li>
+<li><strong>Today's list</strong> of appointments keeps only ID numbers, times, appointment types, statuses, item codes and one-way name codes, in memory-only session storage, and starts afresh each day. For notes saved into Dentally, only a one-way code of the saved text is kept (so the dentist can replace that exact note later that day), never the text.</li>
+<li><strong>Templates, abbreviations, learned wording and settings</strong> are stored on the dentist's computer. They contain no patient information.</li>
+<li><strong>AI service keys</strong> chosen by the dentist are stored only on their computer and are never synced.</li>
+</ul>
+
+<h2>Where information is sent</h2>
+<ul>
+<li><strong>AI services: only if the dentist chooses one.</strong> By default no AI service is used and nothing leaves the computer. If the dentist chooses an AI service in Settings (for example Groq), the rough notes and that day's treatment are sent to it when the dentist generates a note, and the note may be sent once more for a second check. The practice decides which services may receive patient information. Before anything is sent, the extension checks the rough notes for details that look identifying, such as a name, date, phone number or Medicare number, and warns the dentist.</li>
+<li><strong>Dentally: only on the dentist's click.</strong> When the dentist approves and saves a note, it is inserted into the selected appointment's General Notes. Existing text is never replaced, except a note the extension itself saved there earlier that day, when the dentist chooses Approve &amp; Replace and the note is still exactly as saved.</li>
+<li><strong>Google Drive: optional.</strong> See below.</li>
+</ul>
+
+<h2>Google Drive and Google user data</h2>
+<p>If the dentist connects Google Drive, the extension uses Google's <code>drive.file</code> permission to create, read and update one file in the dentist's own Drive: their profile of templates, abbreviations, examples, learned wording preferences and settings. This file contains no patient information. The extension can see only files it created, uses the dentist's Google account email address only to show which account is connected, and keeps the sign-in token in memory only. Data from Google is used only to keep the dentist's profile in step between their computers; it is not shared with anyone, sent to AI services, or used for advertising.</p>
+<p>Clinical Notes Co-Pilot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The dentist can disconnect at any time in Settings, which also revokes the extension's access; the profile file stays in their Drive until they delete it.</p>
+
+<h2>What it never does</h2>
+<ul>
+<li>It does not sell or share information, or use it for any purpose other than writing the dentist's notes.</li>
+<li>It has no analytics, advertising or tracking, and runs no servers of its own.</li>
+<li>It does not record clinical content in its logs.</li>
+</ul>
+
+<h2>Changes and questions</h2>
+<p>This policy is updated when the extension changes what it reads, keeps or sends; the date above shows the latest version. Questions about this policy can be directed to the practice that provides the extension to its dentists.</p>
+
+<nav><a href="./">Home</a><a href="terms.html">Terms of use</a></nav>
+</main>
+</body>
+</html>
